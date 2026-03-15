@@ -13,6 +13,51 @@ export const metadata: Metadata = {
  */
 const POSTS = [
   {
+    slug: 'moving-checklist-30-days',
+    title: 'Moving Checklist: 30 Days Before Your Move',
+    excerpt:
+      'Week-by-week moving checklist covering everything from booking movers to unpacking. Never miss a step.',
+    date: 'March 15, 2026',
+    readTime: '10 min read',
+    category: 'Planning',
+  },
+  {
+    slug: 'best-time-to-move',
+    title: 'Best Time of Year to Move (and Save Money)',
+    excerpt:
+      'Moving in winter or mid-week can save you 20–30%. Month-by-month breakdown of demand, pricing, and savings.',
+    date: 'March 15, 2026',
+    readTime: '8 min read',
+    category: 'Tips',
+  },
+  {
+    slug: 'how-to-avoid-moving-scams',
+    title: 'How to Avoid Moving Scams: 10 Red Flags to Watch For',
+    excerpt:
+      '10 red flags that signal a moving scam, how to verify any mover, and what to do if you get scammed.',
+    date: 'March 15, 2026',
+    readTime: '9 min read',
+    category: 'Safety',
+  },
+  {
+    slug: 'local-vs-long-distance-moving',
+    title: 'Local vs Long Distance Moving: Key Differences',
+    excerpt:
+      'Local moves are hourly, long distance is weight-based. Full comparison of pricing, timelines, and regulations.',
+    date: 'March 15, 2026',
+    readTime: '8 min read',
+    category: 'Guides',
+  },
+  {
+    slug: 'movers-cost-2026-price-guide',
+    title: 'How Much Do Movers Cost in 2026? Complete Price Guide',
+    excerpt:
+      'Full 2026 moving cost breakdown by home size, distance, and service type. Local $400–$2,500, long distance $2,500–$12,000+.',
+    date: 'March 15, 2026',
+    readTime: '9 min read',
+    category: 'Pricing',
+  },
+  {
     slug: 'moving-company-cost',
     title: 'Moving Company Cost in 2026: By Move Type, Home Size & Services',
     excerpt:
