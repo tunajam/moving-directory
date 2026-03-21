@@ -22,6 +22,31 @@ const GUIDES = [
     excerpt: 'Week-by-week timeline, packing tips, utility transfer guide, and everything you need before, during, and after.',
   },
   {
+    slug: 'how-much-does-moving-cost',
+    title: 'How Much Does Hiring Movers Cost in 2026?',
+    excerpt: 'Local vs long-distance pricing, costs by home size, hidden fees, DIY vs full-service comparison, and how to save.',
+  },
+  {
+    slug: 'long-distance-moving-guide',
+    title: 'Long Distance Moving Guide: Everything You Need to Know',
+    excerpt: 'Planning timelines, cost breakdowns by distance, interstate regulations, packing strategies, and delivery windows.',
+  },
+  {
+    slug: 'packing-tips-for-moving',
+    title: 'Packing Tips That Professional Movers Actually Use',
+    excerpt: 'Room-by-room packing techniques, labeling systems, fragile item handling, and the mistakes that cause damage.',
+  },
+  {
+    slug: 'moving-scams-to-avoid',
+    title: 'Moving Scams: 8 Red Flags and How to Protect Yourself',
+    excerpt: 'Hostage loads, lowball estimates, fake reviews, missing licenses, and what to do if you get scammed.',
+  },
+  {
+    slug: 'apartment-moving-guide',
+    title: 'Apartment Moving Guide: Tips for Renters',
+    excerpt: 'Elevator reservations, security deposits, narrow hallways, lease timing, and apartment-specific moving logistics.',
+  },
+  {
     slug: 'getting-started',
     title: `Getting Started with ${config.industry.singular}`,
     excerpt: 'Everything you need to know before hiring a provider.',
