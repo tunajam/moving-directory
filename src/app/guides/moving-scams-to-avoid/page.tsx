@@ -96,7 +96,7 @@ export default function MovingScamsToAvoid() {
         </ul>
         <p><strong>Protection:</strong> Pay by credit card whenever possible — you have chargeback rights. Never pay more than a small booking fee upfront. The bulk of payment should happen at delivery.</p>
 
-        <AdSlot position="mid" className="my-8" />
+        <AdSlot position="top" className="my-8" />
 
         <h2>Red Flag #5: Blank or Vague Contracts</h2>
         <p>

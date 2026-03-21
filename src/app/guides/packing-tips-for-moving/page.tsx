@@ -107,7 +107,7 @@ export default function PackingTipsForMoving() {
           <li><strong>Drawers:</strong> For local moves, leave soft items (clothes, linens) in dresser drawers and wrap the dresser in stretch film. For long-distance, empty them.</li>
         </ul>
 
-        <AdSlot position="mid" className="my-8" />
+        <AdSlot position="top" className="my-8" />
 
         <h2>Living Room</h2>
         <ul>

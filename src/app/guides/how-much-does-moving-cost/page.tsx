@@ -127,7 +127,7 @@ export default function HowMuchDoesMovingCost() {
           <li><strong>Weekend/holiday premiums:</strong> 10–25% surcharge for Saturday moves or peak dates.</li>
         </ul>
 
-        <AdSlot position="mid" className="my-8" />
+        <AdSlot position="top" className="my-8" />
 
         <h2>DIY vs. Hiring Movers: Real Cost Comparison</h2>
         <p>

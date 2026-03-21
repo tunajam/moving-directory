@@ -102,7 +102,7 @@ export default function LongDistanceMovingGuide() {
           <li>Prep cash for mover tips</li>
         </ul>
 
-        <AdSlot position="mid" className="my-8" />
+        <AdSlot position="top" className="my-8" />
 
         <h2>Interstate Moving Regulations You Should Know</h2>
         <p>
