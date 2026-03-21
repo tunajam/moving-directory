@@ -124,7 +124,7 @@ export default function ApartmentMovingGuide() {
           <li>Protect hallway walls with moving blankets — you&apos;ll be charged for any damage to common areas</li>
         </ul>
 
-        <AdSlot position="mid" className="my-8" />
+        <AdSlot position="top" className="my-8" />
 
         <h2>Apartment-Specific Packing Tips</h2>
         <p>
